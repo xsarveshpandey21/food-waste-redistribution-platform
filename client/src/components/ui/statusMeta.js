@@ -1,0 +1,41 @@
+import {
+  Ban,
+  CheckCheck,
+  CircleCheckBig,
+  CircleDot,
+  FilePen,
+  Hourglass,
+  Leaf,
+  Lock,
+  Package,
+  PackageCheck,
+  Search,
+  ThumbsUp,
+  TimerOff,
+  Truck,
+  UserCheck,
+  XCircle,
+} from 'lucide-react';
+
+// Every status has a unique combination of icon + fill/outline style + text, so it is
+// distinguishable without colour (required for the black-and-white theme and WCAG 1.4.1).
+export const STATUS_META = {
+  draft: { label: 'Draft', icon: FilePen, variant: 'dashed', tone: 'neutral' },
+  available: { label: 'Available', icon: Leaf, variant: 'solid', tone: 'success' },
+  reserved: { label: 'Reserved', icon: Lock, variant: 'outline', tone: 'warning' },
+  collected: { label: 'Collected', icon: PackageCheck, variant: 'soft', tone: 'info' },
+  completed: { label: 'Completed', icon: CheckCheck, variant: 'solid', tone: 'neutral' },
+  cancelled: { label: 'Cancelled', icon: Ban, variant: 'dashed', tone: 'neutral' },
+  expired: { label: 'Expired', icon: TimerOff, variant: 'dotted', tone: 'danger' },
+  pending: { label: 'Pending', icon: Hourglass, variant: 'outline', tone: 'warning' },
+  accepted: { label: 'Accepted', icon: ThumbsUp, variant: 'soft', tone: 'success' },
+  rejected: { label: 'Rejected', icon: XCircle, variant: 'dashed', tone: 'danger' },
+  in_progress: { label: 'In progress', icon: Truck, variant: 'soft', tone: 'info' },
+  assigned: { label: 'Assigned', icon: UserCheck, variant: 'outline', tone: 'info' },
+  picked_up: { label: 'Picked up', icon: Package, variant: 'soft', tone: 'warning' },
+  delivered: { label: 'Delivered', icon: CircleCheckBig, variant: 'solid', tone: 'success' },
+  open: { label: 'Open', icon: CircleDot, variant: 'outline', tone: 'warning' },
+  reviewing: { label: 'Reviewing', icon: Search, variant: 'soft', tone: 'info' },
+  resolved: { label: 'Resolved', icon: CheckCheck, variant: 'solid', tone: 'neutral' },
+  dismissed: { label: 'Dismissed', icon: Ban, variant: 'dotted', tone: 'neutral' },
+};
