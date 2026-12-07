@@ -1,0 +1,160 @@
+{
+ "url": "/login",
+ "height": 900,
+ "els": [
+  {
+   "tag": "a",
+   "cls": "skip-link",
+   "text": "Skip to main content",
+   "aria": "",
+   "href": "#main",
+   "x": 8,
+   "y": -72,
+   "w": 183,
+   "h": 40
+  },
+  {
+   "tag": "header",
+   "cls": "container-page flex h-16 items-center justify-between",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "",
+   "x": 80,
+   "y": 0,
+   "w": 1280,
+   "h": 64
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center gap-2 font-semibold text-fg no-underline ho",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "/",
+   "x": 112,
+   "y": 10,
+   "w": 123,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "",
+   "aria": "Switch to light mode",
+   "href": "",
+   "x": 1284,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "aside",
+   "cls": "hidden max-w-sm lg:block",
+   "text": "Good food should feed people, not landfills. List surplus food in under a minute",
+   "aria": "Why join",
+   "href": "",
+   "x": 216,
+   "y": 324,
+   "w": 384,
+   "h": 195
+  },
+  {
+   "tag": "h2",
+   "cls": "text-3xl",
+   "text": "Good food should feed people, not landfills.",
+   "aria": "",
+   "href": "",
+   "x": 216,
+   "y": 324,
+   "w": 384,
+   "h": 75
+  },
+  {
+   "tag": "h1",
+   "cls": "text-2xl",
+   "text": "Sign in",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 266,
+   "w": 510,
+   "h": 31
+  },
+  {
+   "tag": "a",
+   "cls": "",
+   "text": "Create an account",
+   "aria": "",
+   "href": "/register",
+   "x": 750,
+   "y": 302,
+   "w": 112,
+   "h": 19
+  },
+  {
+   "tag": "label",
+   "cls": "text-sm font-medium text-fg",
+   "text": "Email*",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 346,
+   "w": 510,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "cls": "w-full rounded border bg-surface px-3 text-base text-fg placeholder:text-fg-mute",
+   "text": "",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 373,
+   "w": 510,
+   "h": 44
+  },
+  {
+   "tag": "label",
+   "cls": "text-sm font-medium text-fg",
+   "text": "Password*",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 439,
+   "w": 510,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "cls": "w-full rounded border bg-surface px-3 text-base text-fg placeholder:text-fg-mute",
+   "text": "",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 466,
+   "w": 510,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "absolute right-0 top-0 flex h-full min-w-touch items-center justify-center text-",
+   "text": "",
+   "aria": "Show password",
+   "href": "",
+   "x": 1147,
+   "y": 466,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Sign in",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 532,
+   "w": 510,
+   "h": 44
+  }
+ ]
+}

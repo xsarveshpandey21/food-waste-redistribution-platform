@@ -1,0 +1,226 @@
+{
+ "url": "/register",
+ "height": 1062,
+ "els": [
+  {
+   "tag": "a",
+   "cls": "skip-link",
+   "text": "Skip to main content",
+   "aria": "",
+   "href": "#main",
+   "x": 8,
+   "y": -72,
+   "w": 183,
+   "h": 40
+  },
+  {
+   "tag": "header",
+   "cls": "container-page flex h-16 items-center justify-between",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "",
+   "x": 80,
+   "y": 0,
+   "w": 1280,
+   "h": 64
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center gap-2 font-semibold text-fg no-underline ho",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "/",
+   "x": 112,
+   "y": 10,
+   "w": 123,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "",
+   "aria": "Switch to light mode",
+   "href": "",
+   "x": 1284,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "aside",
+   "cls": "hidden max-w-sm lg:block",
+   "text": "Good food should feed people, not landfills. List surplus food in under a minute",
+   "aria": "Why join",
+   "href": "",
+   "x": 216,
+   "y": 405,
+   "w": 384,
+   "h": 195
+  },
+  {
+   "tag": "h2",
+   "cls": "text-3xl",
+   "text": "Good food should feed people, not landfills.",
+   "aria": "",
+   "href": "",
+   "x": 216,
+   "y": 405,
+   "w": 384,
+   "h": 75
+  },
+  {
+   "tag": "h1",
+   "cls": "text-2xl",
+   "text": "Create your account",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 145,
+   "w": 510,
+   "h": 31
+  },
+  {
+   "tag": "a",
+   "cls": "",
+   "text": "Sign in",
+   "aria": "",
+   "href": "/login",
+   "x": 804,
+   "y": 181,
+   "w": 42,
+   "h": 19
+  },
+  {
+   "tag": "label",
+   "cls": "flex cursor-pointer flex-col gap-1 rounded-lg border-2 p-4 transition-colors has",
+   "text": "Donor Restaurant, hotel, hostel, event or household with surplus food",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 306,
+   "w": 162,
+   "h": 164
+  },
+  {
+   "tag": "label",
+   "cls": "flex cursor-pointer flex-col gap-1 rounded-lg border-2 p-4 transition-colors has",
+   "text": "NGO / Recipient Organisation that feeds people and can receive food",
+   "aria": "",
+   "href": "",
+   "x": 855,
+   "y": 306,
+   "w": 162,
+   "h": 164
+  },
+  {
+   "tag": "label",
+   "cls": "flex cursor-pointer flex-col gap-1 rounded-lg border-2 p-4 transition-colors has",
+   "text": "Volunteer Pick up food and deliver it to NGOs nearby",
+   "aria": "",
+   "href": "",
+   "x": 1029,
+   "y": 306,
+   "w": 162,
+   "h": 164
+  },
+  {
+   "tag": "label",
+   "cls": "text-sm font-medium text-fg",
+   "text": "Full name*",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 486,
+   "w": 510,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "cls": "w-full rounded border bg-surface px-3 text-base text-fg placeholder:text-fg-mute",
+   "text": "",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 513,
+   "w": 510,
+   "h": 44
+  },
+  {
+   "tag": "label",
+   "cls": "text-sm font-medium text-fg",
+   "text": "Email*",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 579,
+   "w": 510,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "cls": "w-full rounded border bg-surface px-3 text-base text-fg placeholder:text-fg-mute",
+   "text": "",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 606,
+   "w": 510,
+   "h": 44
+  },
+  {
+   "tag": "label",
+   "cls": "text-sm font-medium text-fg",
+   "text": "Password*",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 672,
+   "w": 247,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "cls": "w-full rounded border bg-surface px-3 text-base text-fg placeholder:text-fg-mute",
+   "text": "",
+   "aria": "",
+   "href": "",
+   "x": 681,
+   "y": 699,
+   "w": 247,
+   "h": 44
+  },
+  {
+   "tag": "label",
+   "cls": "text-sm font-medium text-fg",
+   "text": "Confirm password*",
+   "aria": "",
+   "href": "",
+   "x": 944,
+   "y": 672,
+   "w": 247,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "cls": "w-full rounded border bg-surface px-3 text-base text-fg placeholder:text-fg-mute",
+   "text": "",
+   "aria": "",
+   "href": "",
+   "x": 944,
+   "y": 699,
+   "w": 247,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Continue",
+   "aria": "",
+   "href": "",
+   "x": 1075,
+   "y": 815,
+   "w": 116,
+   "h": 44
+  }
+ ]
+}

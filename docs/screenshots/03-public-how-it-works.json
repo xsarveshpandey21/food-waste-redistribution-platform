@@ -1,0 +1,303 @@
+{
+ "url": "/how-it-works",
+ "height": 1492,
+ "els": [
+  {
+   "tag": "a",
+   "cls": "skip-link",
+   "text": "Skip to main content",
+   "aria": "",
+   "href": "#main",
+   "x": 8,
+   "y": -72,
+   "w": 183,
+   "h": 40
+  },
+  {
+   "tag": "header",
+   "cls": "sticky top-0 z-30 border-b border-border bg-surface/95 backdrop-blur",
+   "text": "FoodShare How it works About Sign in Get started",
+   "aria": "",
+   "href": "",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 65
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center gap-2 font-semibold text-fg no-underline ho",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "/",
+   "x": 112,
+   "y": 10,
+   "w": 123,
+   "h": 44
+  },
+  {
+   "tag": "nav",
+   "cls": "hidden md:block",
+   "text": "How it works About",
+   "aria": "Main",
+   "href": "",
+   "x": 581,
+   "y": 10,
+   "w": 175,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center rounded px-3 text-sm font-medium no-underli",
+   "text": "How it works",
+   "aria": "",
+   "href": "/how-it-works",
+   "x": 581,
+   "y": 10,
+   "w": 107,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center rounded px-3 text-sm font-medium no-underli",
+   "text": "About",
+   "aria": "",
+   "href": "/about",
+   "x": 692,
+   "y": 10,
+   "w": 63,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "",
+   "aria": "Switch to light mode",
+   "href": "",
+   "x": 1101,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Sign in",
+   "aria": "",
+   "href": "/login",
+   "x": 1153,
+   "y": 14,
+   "w": 70,
+   "h": 36
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Get started",
+   "aria": "",
+   "href": "/register",
+   "x": 1231,
+   "y": 14,
+   "w": 97,
+   "h": 36
+  },
+  {
+   "tag": "h1",
+   "cls": "text-3xl",
+   "text": "How it works",
+   "aria": "",
+   "href": "",
+   "x": 240,
+   "y": 113,
+   "w": 960,
+   "h": 38
+  },
+  {
+   "tag": "h2",
+   "cls": "flex items-center gap-2 text-xl",
+   "text": "Donors list surplus food",
+   "aria": "",
+   "href": "",
+   "x": 333,
+   "y": 282,
+   "w": 842,
+   "h": 28
+  },
+  {
+   "tag": "h2",
+   "cls": "flex items-center gap-2 text-xl",
+   "text": "NGOs find and request it",
+   "aria": "",
+   "href": "",
+   "x": 333,
+   "y": 440,
+   "w": 842,
+   "h": 28
+  },
+  {
+   "tag": "h2",
+   "cls": "flex items-center gap-2 text-xl",
+   "text": "Volunteers deliver it",
+   "aria": "",
+   "href": "",
+   "x": 333,
+   "y": 598,
+   "w": 842,
+   "h": 28
+  },
+  {
+   "tag": "h2",
+   "cls": "mt-14 text-2xl",
+   "text": "Status at every step",
+   "aria": "",
+   "href": "",
+   "x": 240,
+   "y": 763,
+   "w": 960,
+   "h": 31
+  },
+  {
+   "tag": "h3",
+   "cls": "text-lg",
+   "text": "Donation",
+   "aria": "",
+   "href": "",
+   "x": 261,
+   "y": 839,
+   "w": 267,
+   "h": 27
+  },
+  {
+   "tag": "h3",
+   "cls": "text-lg",
+   "text": "Request",
+   "aria": "",
+   "href": "",
+   "x": 586,
+   "y": 839,
+   "w": 267,
+   "h": 27
+  },
+  {
+   "tag": "h3",
+   "cls": "text-lg",
+   "text": "Delivery",
+   "aria": "",
+   "href": "",
+   "x": 912,
+   "y": 839,
+   "w": 267,
+   "h": 27
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Donate food",
+   "aria": "",
+   "href": "/register?role=donor",
+   "x": 240,
+   "y": 1114,
+   "w": 114,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Register your NGO",
+   "aria": "",
+   "href": "/register?role=recipient",
+   "x": 366,
+   "y": 1114,
+   "w": 153,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Volunteer",
+   "aria": "",
+   "href": "/register?role=volunteer",
+   "x": 531,
+   "y": 1114,
+   "w": 95,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center gap-2 font-semibold text-fg no-underline ho",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "/",
+   "x": 112,
+   "y": 1231,
+   "w": 123,
+   "h": 44
+  },
+  {
+   "tag": "nav",
+   "cls": "",
+   "text": "About How it works Join as a donor Join as an NGO Volunteer",
+   "aria": "Footer",
+   "href": "",
+   "x": 1106,
+   "y": 1231,
+   "w": 222,
+   "h": 140
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center",
+   "text": "About",
+   "aria": "",
+   "href": "/about",
+   "x": 1106,
+   "y": 1231,
+   "w": 38,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center",
+   "text": "How it works",
+   "aria": "",
+   "href": "/how-it-works",
+   "x": 1233,
+   "y": 1231,
+   "w": 80,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center",
+   "text": "Join as a donor",
+   "aria": "",
+   "href": "/register?role=donor",
+   "x": 1106,
+   "y": 1279,
+   "w": 94,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center",
+   "text": "Join as an NGO",
+   "aria": "",
+   "href": "/register?role=recipient",
+   "x": 1233,
+   "y": 1279,
+   "w": 95,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center",
+   "text": "Volunteer",
+   "aria": "",
+   "href": "/register?role=volunteer",
+   "x": 1106,
+   "y": 1327,
+   "w": 60,
+   "h": 44
+  }
+ ]
+}

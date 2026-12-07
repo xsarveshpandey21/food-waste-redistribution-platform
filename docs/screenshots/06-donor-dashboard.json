@@ -1,0 +1,281 @@
+{
+ "url": "/donor",
+ "height": 900,
+ "els": [
+  {
+   "tag": "a",
+   "cls": "skip-link",
+   "text": "Skip to main content",
+   "aria": "",
+   "href": "#main",
+   "x": 8,
+   "y": -72,
+   "w": 183,
+   "h": 40
+  },
+  {
+   "tag": "aside",
+   "cls": "sticky top-0 hidden h-screen w-64 shrink-0 flex-col overflow-y-auto border-r bor",
+   "text": "FoodShare DONOR Dashboard New donation My donations Requests inbox Nearby NGOs A",
+   "aria": "",
+   "href": "",
+   "x": 0,
+   "y": 0,
+   "w": 256,
+   "h": 900
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center gap-2 font-semibold text-fg no-underline ho",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "/donor",
+   "x": 20,
+   "y": 10,
+   "w": 123,
+   "h": 44
+  },
+  {
+   "tag": "nav",
+   "cls": "flex flex-col gap-6 px-3 py-4",
+   "text": "DONOR Dashboard New donation My donations Requests inbox Nearby NGOs ACCOUNT Not",
+   "aria": "Dashboard",
+   "href": "",
+   "x": 0,
+   "y": 64,
+   "w": 255,
+   "h": 484
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Dashboard",
+   "aria": "",
+   "href": "/donor",
+   "x": 12,
+   "y": 106,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "New donation",
+   "aria": "",
+   "href": "/donor/donations/new",
+   "x": 12,
+   "y": 154,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "My donations",
+   "aria": "",
+   "href": "/donor/donations",
+   "x": 12,
+   "y": 202,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Requests inbox",
+   "aria": "",
+   "href": "/donor/requests",
+   "x": 12,
+   "y": 250,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Nearby NGOs",
+   "aria": "",
+   "href": "/donor/nearby-ngos",
+   "x": 12,
+   "y": 298,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Notifications",
+   "aria": "",
+   "href": "/notifications",
+   "x": 12,
+   "y": 392,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Report an issue",
+   "aria": "",
+   "href": "/complaints/new",
+   "x": 12,
+   "y": 440,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Profile",
+   "aria": "",
+   "href": "/profile",
+   "x": 12,
+   "y": 488,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "header",
+   "cls": "sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-b border-b",
+   "text": "2 RV Rahul Verma Donor",
+   "aria": "",
+   "href": "",
+   "x": 256,
+   "y": 0,
+   "w": 1184,
+   "h": 64
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex min-h-touch min-w-touch items-center justify-center gap-2 rounded px",
+   "text": "2",
+   "aria": "Notifications, 2 unread",
+   "href": "",
+   "x": 1160,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "",
+   "aria": "Switch to light mode",
+   "href": "",
+   "x": 1208,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex min-h-touch min-w-touch items-center justify-center gap-2 rounded px",
+   "text": "RV Rahul Verma Donor",
+   "aria": "Account menu for Rahul Verma",
+   "href": "",
+   "x": 1256,
+   "y": 10,
+   "w": 160,
+   "h": 44
+  },
+  {
+   "tag": "h1",
+   "cls": "text-2xl sm:text-3xl",
+   "text": "Hello, Annapurna Restaurant",
+   "aria": "",
+   "href": "",
+   "x": 288,
+   "y": 88,
+   "w": 372,
+   "h": 38
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Create donation",
+   "aria": "",
+   "href": "/donor/donations/new",
+   "x": 1248,
+   "y": 110,
+   "w": 160,
+   "h": 44
+  },
+  {
+   "tag": "h2",
+   "cls": "text-lg",
+   "text": "Expiring soon",
+   "aria": "",
+   "href": "",
+   "x": 309,
+   "y": 333,
+   "w": 105,
+   "h": 27
+  },
+  {
+   "tag": "a",
+   "cls": "",
+   "text": "All listings",
+   "aria": "",
+   "href": "/donor/donations",
+   "x": 743,
+   "y": 333,
+   "w": 72,
+   "h": 24
+  },
+  {
+   "tag": "a",
+   "cls": "font-medium",
+   "text": "Dal makhani and rotis",
+   "aria": "",
+   "href": "/donor/donations/6b12a63cb43bdd8261ae6d4f",
+   "x": 309,
+   "y": 402,
+   "w": 159,
+   "h": 21
+  },
+  {
+   "tag": "a",
+   "cls": "font-medium",
+   "text": "Buttermilk",
+   "aria": "",
+   "href": "/donor/donations/6b12a63cb43bdd8261ae6d59",
+   "x": 309,
+   "y": 472,
+   "w": 76,
+   "h": 21
+  },
+  {
+   "tag": "a",
+   "cls": "font-medium",
+   "text": "Veg biryani",
+   "aria": "",
+   "href": "/donor/donations/6b12a63cb43bdd8261ae6d4d",
+   "x": 309,
+   "y": 542,
+   "w": 82,
+   "h": 21
+  },
+  {
+   "tag": "h2",
+   "cls": "text-lg",
+   "text": "Recent activity",
+   "aria": "",
+   "href": "",
+   "x": 881,
+   "y": 333,
+   "w": 112,
+   "h": 27
+  },
+  {
+   "tag": "a",
+   "cls": "",
+   "text": "All notifications",
+   "aria": "",
+   "href": "/notifications",
+   "x": 1278,
+   "y": 333,
+   "w": 109,
+   "h": 24
+  }
+ ]
+}

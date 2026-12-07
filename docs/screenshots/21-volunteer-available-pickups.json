@@ -1,0 +1,270 @@
+{
+ "url": "/volunteer/available",
+ "height": 900,
+ "els": [
+  {
+   "tag": "a",
+   "cls": "skip-link",
+   "text": "Skip to main content",
+   "aria": "",
+   "href": "#main",
+   "x": 8,
+   "y": -72,
+   "w": 183,
+   "h": 40
+  },
+  {
+   "tag": "aside",
+   "cls": "sticky top-0 hidden h-screen w-64 shrink-0 flex-col overflow-y-auto border-r bor",
+   "text": "FoodShare VOLUNTEER Dashboard Available pickups My tasks ACCOUNT Notifications R",
+   "aria": "",
+   "href": "",
+   "x": 0,
+   "y": 0,
+   "w": 256,
+   "h": 900
+  },
+  {
+   "tag": "a",
+   "cls": "inline-flex min-h-touch items-center gap-2 font-semibold text-fg no-underline ho",
+   "text": "FoodShare",
+   "aria": "",
+   "href": "/volunteer",
+   "x": 20,
+   "y": 10,
+   "w": 123,
+   "h": 44
+  },
+  {
+   "tag": "nav",
+   "cls": "flex flex-col gap-6 px-3 py-4",
+   "text": "VOLUNTEER Dashboard Available pickups My tasks ACCOUNT Notifications Report an i",
+   "aria": "Dashboard",
+   "href": "",
+   "x": 0,
+   "y": 64,
+   "w": 255,
+   "h": 388
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Dashboard",
+   "aria": "",
+   "href": "/volunteer",
+   "x": 12,
+   "y": 106,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Available pickups",
+   "aria": "",
+   "href": "/volunteer/available",
+   "x": 12,
+   "y": 154,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "My tasks",
+   "aria": "",
+   "href": "/volunteer/tasks",
+   "x": 12,
+   "y": 202,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Notifications",
+   "aria": "",
+   "href": "/notifications",
+   "x": 12,
+   "y": 296,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Report an issue",
+   "aria": "",
+   "href": "/complaints/new",
+   "x": 12,
+   "y": 344,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "cls": "flex min-h-touch items-center gap-3 rounded px-3 text-sm font-medium no-underlin",
+   "text": "Profile",
+   "aria": "",
+   "href": "/profile",
+   "x": 12,
+   "y": 392,
+   "w": 231,
+   "h": 44
+  },
+  {
+   "tag": "header",
+   "cls": "sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-b border-b",
+   "text": "1 RK Ravi Kumar Volunteer",
+   "aria": "",
+   "href": "",
+   "x": 256,
+   "y": 0,
+   "w": 1184,
+   "h": 64
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex min-h-touch min-w-touch items-center justify-center gap-2 rounded px",
+   "text": "1",
+   "aria": "Notifications, 1 unread",
+   "href": "",
+   "x": 1168,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "",
+   "aria": "Switch to light mode",
+   "href": "",
+   "x": 1216,
+   "y": 10,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex min-h-touch min-w-touch items-center justify-center gap-2 rounded px",
+   "text": "RK Ravi Kumar Volunteer",
+   "aria": "Account menu for Ravi Kumar",
+   "href": "",
+   "x": 1264,
+   "y": 10,
+   "w": 152,
+   "h": 44
+  },
+  {
+   "tag": "h1",
+   "cls": "text-2xl sm:text-3xl",
+   "text": "Available pickups",
+   "aria": "",
+   "href": "",
+   "x": 288,
+   "y": 88,
+   "w": 452,
+   "h": 38
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "List",
+   "aria": "",
+   "href": "",
+   "x": 1261,
+   "y": 179,
+   "w": 70,
+   "h": 36
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Map",
+   "aria": "",
+   "href": "",
+   "x": 1330,
+   "y": 179,
+   "w": 77,
+   "h": 36
+  },
+  {
+   "tag": "h3",
+   "cls": "text-lg",
+   "text": "Paneer curry",
+   "aria": "",
+   "href": "",
+   "x": 305,
+   "y": 249,
+   "w": 97,
+   "h": 27
+  },
+  {
+   "tag": "div",
+   "cls": "h-full min-h-[176px] w-full leaflet-container leaflet-touch leaflet-retina leafl",
+   "text": "D + − Leaflet | © OpenStreetMap contributors",
+   "aria": "",
+   "href": "",
+   "x": 306,
+   "y": 407,
+   "w": 516,
+   "h": 176
+  },
+  {
+   "tag": "a",
+   "cls": "leaflet-control-zoom-in",
+   "text": "+",
+   "aria": "Zoom in",
+   "href": "#",
+   "x": 318,
+   "y": 419,
+   "w": 30,
+   "h": 30
+  },
+  {
+   "tag": "a",
+   "cls": "leaflet-control-zoom-out",
+   "text": "−",
+   "aria": "Zoom out",
+   "href": "#",
+   "x": 318,
+   "y": 449,
+   "w": 30,
+   "h": 30
+  },
+  {
+   "tag": "a",
+   "cls": "",
+   "text": "Leaflet",
+   "aria": "",
+   "href": "https://leafletjs.com",
+   "x": 593,
+   "y": 567,
+   "w": 51,
+   "h": 14
+  },
+  {
+   "tag": "a",
+   "cls": "",
+   "text": "OpenStreetMap",
+   "aria": "",
+   "href": "https://www.openstreetmap.org/copyright",
+   "x": 666,
+   "y": 567,
+   "w": 85,
+   "h": 14
+  },
+  {
+   "tag": "button",
+   "cls": "inline-flex select-none items-center justify-center rounded font-medium no-under",
+   "text": "Accept task",
+   "aria": "",
+   "href": "",
+   "x": 305,
+   "y": 594,
+   "w": 518,
+   "h": 44
+  }
+ ]
+}
