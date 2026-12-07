@@ -15,7 +15,7 @@ const ROUTER_FUTURE = {
   v7_skipActionErrorRevalidation: true,
 };
 
-const router = createBrowserRouter(routes, { future: ROUTER_FUTURE });
+const router = createBrowserRouter(routes, { basename: import.meta.env.BASE_URL, future: ROUTER_FUTURE });
 
 export default function App() {
   const [queryClient] = useState(createQueryClient);

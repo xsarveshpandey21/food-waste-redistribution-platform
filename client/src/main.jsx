@@ -7,7 +7,11 @@ import '@/styles/index.css';
 async function enableMocks() {
   if (!env.useMock) return;
   const { worker } = await import('@/mocks/browser');
-  await worker.start({ onUnhandledRequest: 'bypass', quiet: true });
+  await worker.start({
+    serviceWorker: { url: `${import.meta.env.BASE_URL}mockServiceWorker.js` },
+    onUnhandledRequest: 'bypass',
+    quiet: true,
+  });
   console.info('[mock] Mock Service Worker active: API calls use demo data.');
 }
 
